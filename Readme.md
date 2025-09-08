@@ -7,13 +7,14 @@ JavaScript (JS) is the **language of the web**, powering everything from dynamic
 
 ## 📖 Table of Contents
 1. [What is JavaScript?](./Readme1.md)
-2. [Variables](./Readme2.md)
-3. [Data Types](./Readme3.md)
-4. [Functions](./Readme4.md)
-5. [Conditions](./Readme5.md)
-6. [Loops](./Readme6.md)
-7. [DOM Manipulation](#-dom-manipulation)
-8. [Conclusion](#-conclusion)
+2. [Creator & Fun Facts](./Readme2.md)
+3. [Variables](./Readme3.md)
+4. [Data Types](./Readme4.md)
+5. [Functions](./Readme5.md)
+6. [Conditions](./Readme6.md)
+7. [Loops]()
+8. [DOM Manipulation](#-dom-manipulation)
+9. [Conclusion](./Readme7.md)
 
 ---
 
@@ -22,6 +23,18 @@ JavaScript is a **high-level, interpreted programming language** that runs in br
 It makes web pages **interactive** and **dynamic**.  
 
 ![JavaScript Logo](https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png)
+
+---
+
+## 👨‍💻 Creator & Fun Facts
+- **Creator:** JavaScript was created in **1995** by **Brendan Eich** while working at **Netscape**.  
+- **Amazing Fact:** Brendan Eich wrote the first version of JavaScript in just **10 days**! 😲  
+- **Original Names:** Initially called **Mocha**, then **LiveScript**, and finally **JavaScript**.  
+- **Fun Fact:** Despite the name, JavaScript is **not directly related to Java**—it was a marketing choice to ride Java's popularity.  
+- **Impact:** Today, JavaScript is one of the **most popular programming languages**, used for websites, mobile apps, games, and even server-side programming with Node.js.
+
+![Brendan Eich](https://upload.wikimedia.org/wikipedia/commons/d/d1/Brendan_Eich_Mozilla_Foundation_official_photo.jpg)  
+*Brendan Eich – Creator of JavaScript*
 
 ---
 
