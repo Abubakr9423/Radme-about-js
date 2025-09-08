@@ -363,12 +363,10 @@ console.log(Math.abs(m4%2)+3);
     let y20=8
     let y21=11
     let y22=3
-
+    
     let days = (y20 - y22 - 1) / (y21 - y22) + 1;
 
     console.log(days);
      
     // finish all
     
-
-

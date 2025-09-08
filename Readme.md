@@ -7,12 +7,12 @@ JavaScript (JS) is the **language of the web**, powering everything from dynamic
 
 ## 📖 Table of Contents
 1. [What is JavaScript?](./Readme1.md)
-2. [Creator & Fun Facts](./Readme2.md)
-3. [Variables](./Readme3.md)
-4. [Data Types](./Readme4.md)
-5. [Functions](./Readme5.md)
-6. [Conditions](./Readme6.md)
-7. [Loops]()
+2. [Creator & Fun Facts](./Readme8.md)
+3. [Variables](./Readme2.md)
+4. [Data Types](./Readme3.md)
+5. [Functions](./Readme4.md)
+6. [Conditions](./Readme5.md)
+7. [Loops](./Readme6.md)
 8. [DOM Manipulation](#-dom-manipulation)
 9. [Conclusion](./Readme7.md)
 
